@@ -1,0 +1,11 @@
+# STS Workspace
+.metadata/
+.recommenders/
+.sts4-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
