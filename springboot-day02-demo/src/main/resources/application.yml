@@ -1,0 +1,13 @@
+
+
+
+spring:
+  application:
+    name: springboot-day02-demo
+
+server:
+  port: 8081
+
+app:
+  message: Welcome to Spring Boot Day 02
+  environment: development
